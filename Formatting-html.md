@@ -15,9 +15,13 @@ $to = $indenter->indent($to);
 
 Devoted to cleaning HTML code, closing tags, adding docstrings, etc. Formatting is just one of a dozen of features.
 
+Leaves a lot of notifications in `$tidy->errorBuffer` that are informing how well-formed is HTML. Would be cool for giving more info on gov websites.
+
 Written in C, php-extension available.
 
 http://www.html-tidy.org/
+
+Installation: `sudo apt install libtidy-dev libtidy5 php-tidy`
 
 ```php
             $tidy = new \tidy();
