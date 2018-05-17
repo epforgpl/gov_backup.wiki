@@ -24,6 +24,18 @@ http://www.html-tidy.org/
 Installation: `sudo apt install libtidy-dev libtidy5 php-tidy`
 
 ```php
+            $tidy_config = array(
+                'output-html' => true,
+                'markup' => true,
+                'indent' => true,
+
+                'drop-empty-elements' => false,
+                'drop-empty-paras' => false,
+                'merge-divs' => false,
+                'merge-spans' => false
+                // TODO do we want to show non-important changes?
+            );
+
             $tidy = new \tidy();
             $tidy->parseString($from, $tidy_config, 'UTF8');
             $tidy->cleanRepair();
