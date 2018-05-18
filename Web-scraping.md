@@ -1,0 +1,1 @@
+https://github.com/lorien/awesome-web-scraping
